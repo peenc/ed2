@@ -1,0 +1,13 @@
+build/
+__pycache__/
+*.exe
+*.obj
+*.o
+*.out
+*.jsonl.tmp
+dados_teste/
+saidas_teste/
+data-publica/
+setup-results.jsonl
+restart-results.jsonl
+.vscode/
