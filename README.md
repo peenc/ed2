@@ -3,6 +3,7 @@
 Motor chave-valor persistente em memória secundária (Estruturas de Dados II — UFRRJ).
 
 - **Repositório GitHub:** https://github.com/peenc/ed2
+- **Link da apresentação:** https://www.youtube.com/watch?v=OqQr0WRkzVU
 - **Integrantes:** Allan Sette da Silva, Mayara Silva, Pedro Nunes Cardoso
 
 ## Pré-requisitos
